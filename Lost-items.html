@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>University Lost &amp; Found</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js"></script>
+    </head>
+    <body>
+       <header>
+
+    <nav>
+        <a href="HomePage.html">Home</a>
+        <a href="Lost-items.html" class="active">Lost Items</a>
+        <a href="Found-Items.html" >Found Items</a>
+        <a href="Report-Items.html">Report Item</a>
+    </nav>
+
+</header>
+       <section class="page-header">
+    <h1>Lost Items</h1>
+    <p>View items that students have reported as lost around the university.</p>
+</section>
+
+<section class="container">
+
+    <div class="search-area">
+        <div class="form-group">
+            <label for="lostSearch">Search Item</label>
+            <input type="text"
+                   id="lostSearch"
+                   placeholder="Enter item name...">
+        </div>
+        <div class="form-group">
+            <label for="lostCategory">Category</label>
+
+            <select id="lostCategory">
+                <option>All Categories</option>
+                <option>University Items</option>
+                <option>Electronics</option>
+                <option>Personal Items</option>
+                <option>Books</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="table-container">
+
+        <table border="1" class="item-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Location Lost</th>
+                    <th>Date Lost</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                
+                <tr>
+                    <td>University ID Card</td>
+                    <td>Building 10</td>
+                    <td>20/09/2026</td>
+                    <td>Blue university card</td>
+                </tr>
+                <tr>
+                    <td>Calculator</td>
+                    <td>Library</td>
+                    <td>19/09/2026</td>
+                    <td>Black calculator</td>
+                </tr>
+             <tr>
+                    <td>Keys</td>
+                    <td>Cafeteria</td>
+                    <td>18/09/2026</td>
+                    <td>Three keys</td>
+                </tr>
+
+                <tr>
+                    <td>Headphones</td>
+                    <td>University Library</td>
+                    <td>17/09/2026</td>
+                    <td>White wireless headphones</td>
+                </tr>
+
+                <tr>
+                    <td>Notebook</td>
+                    <td>Building A</td>
+                    <td>16/09/2026</td>
+                    <td>Blue notebook</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p>
+        Did you lose an item?
+        <a href="Report-Items.html" class="btn">Report a Lost Item</a>
+    </p>
+</section> 
+    <footer>
+
+    <p>
+        &copy; 2026 FindIt - University Lost &amp; Found
+    </p>
+
+</footer> 
+
+   
+ 
+    </body>
+</html>
