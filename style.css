@@ -88,6 +88,7 @@ p {
     margin: 8px 5px 8px 0;
     border-radius: 5px;
     cursor: pointer;
+    font-size: 15px;
 }
 
 .button:hover,
@@ -127,6 +128,12 @@ p {
     flex-wrap: wrap;
 }
 
+/* Search button next to the search fields */
+.search-area .btn {
+    align-self: flex-end;
+    margin-bottom: 18px;
+}
+
 .form-group {
     flex: 1;
     min-width: 200px;
@@ -139,12 +146,18 @@ label {
 }
 
 input,
-select {
+select,
+textarea {
     width: 100%;
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
     font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 80px;
 }
 
 
@@ -179,14 +192,43 @@ select {
     background-color: #f0f4f8;
 }
 
-.item-table a {
+
+/* Edit and Delete buttons in the table */
+
+.actions {
+    white-space: nowrap;
+}
+
+.item-table td a {
+    display: inline-block;
     color: #244a73;
     text-decoration: none;
     font-weight: bold;
+    padding: 8px 12px;
+    margin-right: 5px;
+    border: 1px solid #244a73;
+    border-radius: 5px;
 }
 
-.item-table a:hover {
-    text-decoration: underline;
+.item-table td a:hover {
+    background-color: #244a73;
+    color: white;
+}
+
+.item-table td button {
+    color: #a12622;
+    background-color: white;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 12px;
+    border: 1px solid #a12622;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.item-table td button:hover {
+    background-color: #a12622;
+    color: white;
 }
 
 
@@ -200,6 +242,31 @@ form {
 
 form .form-group {
     margin-bottom: 18px;
+}
+
+/* Delete form inside the table */
+.inline-form {
+    display: inline;
+    background: none;
+    padding: 0;
+}
+
+
+/* Success and Error Messages */
+
+.success-msg {
+    background-color: #e6f4ea;
+    color: #1e6b34;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.error-msg {
+    background-color: #fdecea;
+    color: #a12622;
+    padding: 5px 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
 }
 
 
@@ -235,4 +302,10 @@ footer a {
         flex-direction: column;
     }
 
+}
+.step-icon {
+    width: 80px;
+    height: 80px;
+    display: block;
+    margin: 0 auto 10px;
 }
