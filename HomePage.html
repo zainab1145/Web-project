@@ -4,7 +4,7 @@
         <meta charset="UTF-8" />
         <title>University Lost &amp; Found</title>
         <link rel="stylesheet" href="style.css" />
-        <script src="script.js"></script>
+        <script src="PJS.js?v=2" defer></script>
     </head>
     <body>
         
@@ -21,11 +21,11 @@
 
         <a href="HomePage.html" class="active">Home</a>
 
-        <a href="Lost-items.html">Lost Items</a>
+        <a href="Lost-items.php">Lost Items</a>
 
-        <a href="Found-Items.html">Found Items</a>
+        <a href="Found-Items.php">Found Items</a>
 
-        <a href="Report-Items.html">Report Item</a>
+        <a href="Report-Items.php">Report Item</a>
 
     </nav>
 
@@ -44,15 +44,15 @@
     </p>
 
 
-    <a href="Lost-items.html" class="button">
+    <a href="Lost-items.php" class="button">
         View Lost Items
     </a>
 
-    <a href="Found-Items.html" class="button">
+    <a href="Found-Items.php" class="button">
         View Found Items
     </a>
 
-    <a href="Report-Items.html" class="button">
+    <a href="Report-Items.php" class="button">
         Report an Item
     </a>
 
@@ -82,39 +82,30 @@
 
     <h2>How It Works</h2>
 
+    <button type="button" id="toggleButton" class="btn">
+        Show More
+    </button>
 
-    <div>
+    <div id="stepsContent" class="how-it-works"
+         style="display: none;">
 
-        <h3>1. Report</h3>
+        <div>
+            <img src="images/report.jpeg" alt="Report an item" class="step-icon">
+            <h3>1. Report</h3>
+            <p>Report an item you have lost or found.</p>
+        </div>
 
-        <p>
-            Report an item you have lost or found by
-            providing the necessary information.
-        </p>
+        <div>
+            <img src="images/lost.jpeg" alt="Search for lost items" class="step-icon">
+            <h3>2. Search</h3>
+            <p>Browse the lost and found items.</p>
+        </div>
 
-    </div>
-
-
-    <div>
-
-        <h3>2. Search</h3>
-
-        <p>
-            Browse the lost and found items to search
-            for your belongings.
-        </p>
-
-    </div>
-
-
-    <div>
-
-        <h3>3. Recover</h3>
-
-        <p>
-            Find your item and follow the provided
-            information to recover it.
-        </p>
+        <div>
+            <img src="images/found.jpeg" alt="Found items" class="step-icon">
+            <h3>3. Recover</h3>
+            <p>Find your item and follow the provided information.</p>
+        </div>
 
     </div>
 
@@ -135,11 +126,11 @@
 
         <a href="HomePage.html">Home</a> |
 
-        <a href="Lost-items.html">Lost Items</a> |
+        <a href="Lost-items.php">Lost Items</a> |
 
-        <a href="Found-Items.html">Found Items</a> |
+        <a href="Found-Items.php">Found Items</a> |
 
-        <a href="Report-Items.html">Report Item</a>
+        <a href="Report-Items.php">Report Item</a>
 
     </p>
 
